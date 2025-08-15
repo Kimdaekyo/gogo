@@ -1,0 +1,36 @@
+[gd_resource type="Resource" script_class="CardData" load_steps=3 format=3 uid="uid://bf7ucsqdbaulk"]
+
+[ext_resource type="Script" uid="uid://dkw0acjd1hesu" path="res://Data/CardData.gd" id="1_17hnl"]
+[ext_resource type="Resource" uid="uid://dsvfk1l0a5jf" path="res://Data/Effect/HealEffect.tres" id="1_nyyfx"]
+
+[resource]
+script = ExtResource("1_17hnl")
+id = "heal"
+name = "회복"
+description = "체력을 회복하는 기술"
+card_type = "회복"
+effect_resource = ExtResource("1_nyyfx")
+sp_cost = 2
+hp_cost = 0
+turn_cost = 0
+hit_chance = 1.0
+attack_min = 0
+attack_max = 0
+hit_count = 1
+heal = 10
+sp_heal = 0
+once_per_turn = true
+defense_turns = 0
+defense_amount = 0
+evasion_turns = 0
+evasion_amount = 0.0
+buff_effect = Array[String]([])
+debuff_effect = Array[String]([])
+status_effect = ""
+status_chance = 0.0
+critical_chance = 0.1
+special_effect = ""
+target_scope = "단일"
+icon_path = "res://Data/Card_image/heal.png"
+effect_scene_path = "res://Data/Card_effect/heal/heal.tscn"
+metadata/_custom_type_script = "uid://dkw0acjd1hesu"

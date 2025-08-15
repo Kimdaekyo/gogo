@@ -1,0 +1,113 @@
+[gd_scene load_steps=4 format=3 uid="uid://bd8vvmlfs3p45"]
+
+[ext_resource type="Script" uid="uid://dxr4m7ur1jk6n" path="res://Script/battle_scene.gd" id="1_6i1qh"]
+[ext_resource type="Script" uid="uid://b5vpseixc5clu" path="res://Script/CardHandArea.gd" id="2_ttnhc"]
+[ext_resource type="PackedScene" uid="uid://b70hir4u5lcg4" path="res://scene/card_slot.tscn" id="3_2c1i2"]
+
+[node name="BattleScene" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_6i1qh")
+
+[node name="BackgroundBlocker" type="Control" parent="."]
+z_index = 6
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="BackgroundImage" type="TextureRect" parent="."]
+z_index = -1
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+stretch_mode = 5
+
+[node name="MonsterDisplay" type="Control" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -159.0
+offset_top = -269.0
+offset_right = -59.0
+offset_bottom = -169.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="CompanionPanel" type="Control" parent="."]
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 41.0
+offset_top = -522.0
+offset_right = 441.0
+offset_bottom = -82.0
+grow_vertical = 0
+
+[node name="CompanionSlot1" type="Control" parent="CompanionPanel"]
+anchors_preset = 0
+offset_top = 60.0
+offset_right = 100.0
+offset_bottom = 160.0
+
+[node name="CompanionSlot2" type="Control" parent="CompanionPanel"]
+anchors_preset = 0
+offset_top = 170.0
+offset_right = 100.0
+offset_bottom = 270.0
+
+[node name="CompanionSlot3" type="Control" parent="CompanionPanel"]
+anchors_preset = 0
+offset_top = 280.0
+offset_right = 100.0
+offset_bottom = 380.0
+
+[node name="CompanionSlot4" type="Control" parent="CompanionPanel"]
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_top = -50.0
+offset_right = 100.0
+offset_bottom = 50.0
+grow_vertical = 0
+
+[node name="CardPanel" type="Control" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -26.0
+offset_top = 253.0
+offset_right = 36.0
+offset_bottom = 312.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("2_ttnhc")
+card_scene = ExtResource("3_2c1i2")
+
+[node name="EndTurnButton" type="Button" parent="."]
+layout_mode = 1
+anchors_preset = -1
+offset_left = 1750.0
+offset_top = 609.0
+offset_right = 1864.0
+offset_bottom = 650.0
+text = "턴 종료"
+
+[connection signal="pressed" from="EndTurnButton" to="." method="_on_end_turn_button_pressed"]

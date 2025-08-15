@@ -1,0 +1,36 @@
+[gd_resource type="Resource" script_class="CardData" load_steps=3 format=3 uid="uid://b75pnx2udag7f"]
+
+[ext_resource type="Script" uid="uid://dkw0acjd1hesu" path="res://Data/CardData.gd" id="1_ss8w5"]
+[ext_resource type="Resource" uid="uid://h0nwxtg4a53u" path="res://Data/Effect/AttackEffect.tres" id="1_wfpsv"]
+
+[resource]
+script = ExtResource("1_ss8w5")
+id = "scratch"
+name = "햘퀴기"
+description = "햘퀸다."
+card_type = "공격"
+effect_resource = ExtResource("1_wfpsv")
+sp_cost = 1
+hp_cost = 0
+turn_cost = 0
+hit_chance = 1.0
+attack_min = 5
+attack_max = 10
+hit_count = 1
+heal = 0
+sp_heal = 0
+once_per_turn = false
+defense_turns = 0
+defense_amount = 0
+evasion_turns = 0
+evasion_amount = 0.0
+buff_effect = Array[String]([])
+debuff_effect = Array[String]([])
+status_effect = ""
+status_chance = 0.0
+critical_chance = 0.1
+special_effect = ""
+target_scope = "단일"
+icon_path = "res://Data/Card_image/scratch.png"
+effect_scene_path = "res://Data/Card_effect/scratch/scratch.tscn"
+metadata/_custom_type_script = "uid://dkw0acjd1hesu"

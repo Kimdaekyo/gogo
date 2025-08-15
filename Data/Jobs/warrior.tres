@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="JobData" load_steps=2 format=3 uid="uid://bt3e07gsss88l"]
+
+[ext_resource type="Script" uid="uid://daaekyc3nfh5t" path="res://Data/JobData.gd" id="1_vhugm"]
+
+[resource]
+script = ExtResource("1_vhugm")
+id = "warrior"
+strength_plus = 3
+agility_plus = 2
+luck_plus = 1
+wisdom_plus = 0
+max_hp_plus = 0
+max_sp_plus = 0
+defense_plus = 10
+sp_consumption_plus = 0
+evasion_rate_plus = 0.0
+speed_plus = 0.0
+crit_rate_plus = 0.0
+metadata/_custom_type_script = "uid://daaekyc3nfh5t"

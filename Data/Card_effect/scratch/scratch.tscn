@@ -1,0 +1,58 @@
+[gd_scene load_steps=12 format=3 uid="uid://c8d74e372nxhl"]
+
+[ext_resource type="Script" uid="uid://soqml7k47fsd" path="res://Data/Card_effect/CardEffectDelete.gd" id="1_ptnev"]
+[ext_resource type="Texture2D" uid="uid://cwp8xfdie6dcv" path="res://Data/Card_effect/scratch/1.png" id="2_0rqj2"]
+[ext_resource type="Texture2D" uid="uid://0rsg4fipnktp" path="res://Data/Card_effect/scratch/2.png" id="3_806xt"]
+[ext_resource type="Texture2D" uid="uid://cn03nj1pfv27e" path="res://Data/Card_effect/scratch/3.png" id="4_4vhrk"]
+[ext_resource type="Texture2D" uid="uid://by0rmcxl8y8m0" path="res://Data/Card_effect/scratch/4.png" id="5_q244s"]
+[ext_resource type="Texture2D" uid="uid://bu3sml0yctu8b" path="res://Data/Card_effect/scratch/5.png" id="6_ctx5o"]
+[ext_resource type="Texture2D" uid="uid://dl3pvhk6q6452" path="res://Data/Card_effect/scratch/6.png" id="7_7o41n"]
+[ext_resource type="Texture2D" uid="uid://cc66ceqfy2exm" path="res://Data/Card_effect/scratch/7.png" id="8_lrc11"]
+[ext_resource type="Texture2D" uid="uid://bqqs21nui3f4y" path="res://Data/Card_effect/scratch/8.png" id="9_si348"]
+[ext_resource type="AudioStream" uid="uid://b2f3umrohi7yq" path="res://Data/Card_effect/scratch/Sword Impact Hit 2.wav" id="10_mrr1s"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_8te6m"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_0rqj2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_806xt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_4vhrk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_q244s")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_ctx5o")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_7o41n")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_lrc11")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_si348")
+}],
+"loop": false,
+"name": &"default",
+"speed": 20.0
+}]
+
+[node name="effect" type="Node2D"]
+script = ExtResource("1_ptnev")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+position = Vector2(81, 66)
+scale = Vector2(0.7, 0.7)
+sprite_frames = SubResource("SpriteFrames_8te6m")
+autoplay = "default"
+frame = 7
+frame_progress = 1.0
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("10_mrr1s")

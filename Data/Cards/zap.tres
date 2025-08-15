@@ -1,0 +1,36 @@
+[gd_resource type="Resource" script_class="CardData" load_steps=3 format=3 uid="uid://cijdunk3f2o88"]
+
+[ext_resource type="Script" uid="uid://dkw0acjd1hesu" path="res://Data/CardData.gd" id="1_ab8jv"]
+[ext_resource type="Resource" uid="uid://h0nwxtg4a53u" path="res://Data/Effect/AttackEffect.tres" id="1_jaoko"]
+
+[resource]
+script = ExtResource("1_ab8jv")
+id = "zap"
+name = "펀치"
+description = "주먹으로 강력한 공격을 한다."
+card_type = "공격"
+effect_resource = ExtResource("1_jaoko")
+sp_cost = 1
+hp_cost = 0
+turn_cost = 0
+hit_chance = 1.0
+attack_min = 1
+attack_max = 3
+hit_count = 2
+heal = 0
+sp_heal = 0
+once_per_turn = true
+defense_turns = 0
+defense_amount = 0
+evasion_turns = 0
+evasion_amount = 0.0
+buff_effect = Array[String]([])
+debuff_effect = Array[String]([])
+status_effect = ""
+status_chance = 0.0
+critical_chance = 0.1
+special_effect = ""
+target_scope = "단일"
+icon_path = "res://Data/Card_image/zap.png"
+effect_scene_path = "res://Data/Card_effect/zap/zap.tscn"
+metadata/_custom_type_script = "uid://dkw0acjd1hesu"

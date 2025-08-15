@@ -1,0 +1,289 @@
+[gd_scene load_steps=13 format=3 uid="uid://bttqll8ycuttt"]
+
+[ext_resource type="Script" uid="uid://fn552lfqi4o0" path="res://addons/SwiftInv/Scripts/InventoryContainer.gd" id="1_yysum"]
+[ext_resource type="Resource" uid="uid://bs1wpevhcfayb" path="res://Data/Inventories/player_inventory.tres" id="2_3alrf"]
+[ext_resource type="PackedScene" uid="uid://cplnusdbb6wnv" path="res://Data/Inventories/basic_slot.tscn" id="3_bs1bp"]
+[ext_resource type="Script" uid="uid://qyxte55fctcd" path="res://addons/SwiftInv/Scripts/InventorySlot.gd" id="4_o1x68"]
+[ext_resource type="Script" uid="uid://bamt5q6hcra14" path="res://addons/SwiftInv/Scripts/InventoryItem.gd" id="5_4o5me"]
+[ext_resource type="Texture2D" uid="uid://chaw6w0a0ow2x" path="res://Data/Items_img/magic_stone75.png" id="6_4y5dy"]
+[ext_resource type="PackedScene" uid="uid://cropf7sr3sabs" path="res://addons/SwiftInv/Example/example_info.tscn" id="7_2imtv"]
+
+[sub_resource type="Resource" id="Resource_8n6r2"]
+script = ExtResource("5_4o5me")
+id = "Magic_stone"
+name = "Magic_stone"
+type = "기타"
+rarity = "C"
+description = "마력석이다."
+texture = ExtResource("6_4y5dy")
+strength = 0
+agility = 0
+luck = 0
+wisdom = 0
+heal = 0
+sp_heal = 0
+defense = 0
+evasion_rate = 0.0
+crit_rate = 0.0
+escape_rate = 0.0
+status_resist = 0.0
+fire_resist = 0.0
+ice_resist = 0.0
+poison_resist = 0.0
+lightning_resist = 0.0
+sp_cost_reduction = 0
+special_effect = ""
+weight = 0.0
+max_weight_increase = 0
+inventory_slot_increase = 0
+amount = 1
+max_stack = 24
+stackable = false
+card_added = Array[String]([])
+trait_added = Array[String]([])
+icon_path = ""
+material_classification = "기타"
+metadata/_custom_type_script = "uid://bamt5q6hcra14"
+
+[sub_resource type="Resource" id="Resource_ufv7f"]
+script = ExtResource("5_4o5me")
+id = "Magic_stone"
+name = "Magic_stone"
+type = "기타"
+rarity = "C"
+description = "마력석이다."
+texture = ExtResource("6_4y5dy")
+strength = 0
+agility = 0
+luck = 0
+wisdom = 0
+heal = 0
+sp_heal = 0
+defense = 0
+evasion_rate = 0.0
+crit_rate = 0.0
+escape_rate = 0.0
+status_resist = 0.0
+fire_resist = 0.0
+ice_resist = 0.0
+poison_resist = 0.0
+lightning_resist = 0.0
+sp_cost_reduction = 0
+special_effect = ""
+weight = 0.0
+max_weight_increase = 0
+inventory_slot_increase = 0
+amount = 1
+max_stack = 24
+stackable = false
+card_added = Array[String]([])
+trait_added = Array[String]([])
+icon_path = ""
+material_classification = "기타"
+metadata/_custom_type_script = "uid://bamt5q6hcra14"
+
+[sub_resource type="Resource" id="Resource_k2nxi"]
+script = ExtResource("5_4o5me")
+id = "Magic_stone"
+name = "Magic_stone"
+type = "기타"
+rarity = "C"
+description = "마력석이다."
+texture = ExtResource("6_4y5dy")
+strength = 0
+agility = 0
+luck = 0
+wisdom = 0
+heal = 0
+sp_heal = 0
+defense = 0
+evasion_rate = 0.0
+crit_rate = 0.0
+escape_rate = 0.0
+status_resist = 0.0
+fire_resist = 0.0
+ice_resist = 0.0
+poison_resist = 0.0
+lightning_resist = 0.0
+sp_cost_reduction = 0
+special_effect = ""
+weight = 0.0
+max_weight_increase = 0
+inventory_slot_increase = 0
+amount = 1
+max_stack = 24
+stackable = false
+card_added = Array[String]([])
+trait_added = Array[String]([])
+icon_path = ""
+material_classification = "기타"
+metadata/_custom_type_script = "uid://bamt5q6hcra14"
+
+[sub_resource type="Resource" id="Resource_x32io"]
+script = ExtResource("5_4o5me")
+id = "Magic_stone"
+name = "Magic_stone"
+type = "기타"
+rarity = "C"
+description = "마력석이다."
+texture = ExtResource("6_4y5dy")
+strength = 0
+agility = 0
+luck = 0
+wisdom = 0
+heal = 0
+sp_heal = 0
+defense = 0
+evasion_rate = 0.0
+crit_rate = 0.0
+escape_rate = 0.0
+status_resist = 0.0
+fire_resist = 0.0
+ice_resist = 0.0
+poison_resist = 0.0
+lightning_resist = 0.0
+sp_cost_reduction = 0
+special_effect = ""
+weight = 0.0
+max_weight_increase = 0
+inventory_slot_increase = 0
+amount = 1
+max_stack = 24
+stackable = false
+card_added = Array[String]([])
+trait_added = Array[String]([])
+icon_path = ""
+material_classification = "기타"
+metadata/_custom_type_script = "uid://bamt5q6hcra14"
+
+[sub_resource type="Resource" id="Resource_6eulx"]
+script = ExtResource("5_4o5me")
+id = "Magic_stone"
+name = "Magic_stone"
+type = "기타"
+rarity = "C"
+description = "마력석이다."
+texture = ExtResource("6_4y5dy")
+strength = 0
+agility = 0
+luck = 0
+wisdom = 0
+heal = 0
+sp_heal = 0
+defense = 0
+evasion_rate = 0.0
+crit_rate = 0.0
+escape_rate = 0.0
+status_resist = 0.0
+fire_resist = 0.0
+ice_resist = 0.0
+poison_resist = 0.0
+lightning_resist = 0.0
+sp_cost_reduction = 0
+special_effect = ""
+weight = 0.0
+max_weight_increase = 0
+inventory_slot_increase = 0
+amount = 1
+max_stack = 24
+stackable = false
+card_added = Array[String]([])
+trait_added = Array[String]([])
+icon_path = ""
+material_classification = "기타"
+metadata/_custom_type_script = "uid://bamt5q6hcra14"
+
+[node name="Control" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+
+[node name="InventoryContainer" type="GridContainer" parent="."]
+z_index = 10
+layout_mode = 0
+offset_left = 176.0
+offset_top = 224.0
+offset_right = 484.0
+offset_bottom = 428.0
+columns = 3
+script = ExtResource("1_yysum")
+inventory = ExtResource("2_3alrf")
+slot_scene = ExtResource("3_bs1bp")
+
+[node name="Slot0" type="TextureRect" parent="InventoryContainer" node_paths=PackedStringArray("amount_label") instance=ExtResource("3_bs1bp")]
+texture_filter = 1
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+texture = ExtResource("6_4y5dy")
+stretch_mode = 3
+script = ExtResource("4_o1x68")
+drag_preview_pixel_art = true
+amount_label = NodePath("AmountLabel")
+item = SubResource("Resource_8n6r2")
+
+[node name="Slot1" type="TextureRect" parent="InventoryContainer" node_paths=PackedStringArray("amount_label") instance=ExtResource("3_bs1bp")]
+texture_filter = 1
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+texture = ExtResource("6_4y5dy")
+stretch_mode = 3
+script = ExtResource("4_o1x68")
+drag_preview_pixel_art = true
+amount_label = NodePath("AmountLabel")
+item = SubResource("Resource_ufv7f")
+
+[node name="Slot2" type="TextureRect" parent="InventoryContainer" node_paths=PackedStringArray("amount_label") instance=ExtResource("3_bs1bp")]
+texture_filter = 1
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+texture = ExtResource("6_4y5dy")
+stretch_mode = 3
+script = ExtResource("4_o1x68")
+drag_preview_pixel_art = true
+amount_label = NodePath("AmountLabel")
+item = SubResource("Resource_k2nxi")
+
+[node name="Slot3" type="TextureRect" parent="InventoryContainer" node_paths=PackedStringArray("amount_label") instance=ExtResource("3_bs1bp")]
+texture_filter = 1
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+texture = ExtResource("6_4y5dy")
+stretch_mode = 3
+script = ExtResource("4_o1x68")
+drag_preview_pixel_art = true
+amount_label = NodePath("AmountLabel")
+item = SubResource("Resource_x32io")
+
+[node name="Slot4" type="TextureRect" parent="InventoryContainer" node_paths=PackedStringArray("amount_label") instance=ExtResource("3_bs1bp")]
+texture_filter = 1
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+texture = ExtResource("6_4y5dy")
+stretch_mode = 3
+script = ExtResource("4_o1x68")
+drag_preview_pixel_art = true
+amount_label = NodePath("AmountLabel")
+item = SubResource("Resource_6eulx")
+
+[node name="Slot5" type="TextureRect" parent="InventoryContainer" node_paths=PackedStringArray("amount_label") instance=ExtResource("3_bs1bp")]
+texture_filter = 1
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+stretch_mode = 3
+script = ExtResource("4_o1x68")
+drag_preview_pixel_art = true
+amount_label = NodePath("AmountLabel")
+
+[node name="InventoryInfo" parent="." instance=ExtResource("7_2imtv")]
+layout_mode = 1
+offset_right = 0.0
+offset_bottom = 0.0
+
+[node name="Label" type="Label" parent="."]
+layout_mode = 0
+offset_left = 144.0
+offset_top = 192.0
+offset_right = 512.0
+offset_bottom = 224.0
+text = "Inventory 1 (Player)"
+horizontal_alignment = 1
+vertical_alignment = 1

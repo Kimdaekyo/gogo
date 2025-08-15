@@ -1,0 +1,98 @@
+[gd_scene load_steps=16 format=3 uid="uid://bqwyitd4futt2"]
+
+[ext_resource type="Script" uid="uid://soqml7k47fsd" path="res://Data/Card_effect/CardEffectDelete.gd" id="1_a5kqs"]
+[ext_resource type="Texture2D" uid="uid://c5yygfm1sygw2" path="res://Data/Card_effect/guard/1.png" id="2_4m6yx"]
+[ext_resource type="Texture2D" uid="uid://cunwu38wmykxh" path="res://Data/Card_effect/guard/2.png" id="3_a8xie"]
+[ext_resource type="Texture2D" uid="uid://ciodmw4jswlab" path="res://Data/Card_effect/guard/3.png" id="4_lowbc"]
+[ext_resource type="Texture2D" uid="uid://4fkt4u2lx80p" path="res://Data/Card_effect/guard/4.png" id="5_f7pdg"]
+[ext_resource type="Texture2D" uid="uid://unaocosuaee7" path="res://Data/Card_effect/guard/5.png" id="6_aalgg"]
+[ext_resource type="Texture2D" uid="uid://ce5jqsgq5p4w3" path="res://Data/Card_effect/guard/6.png" id="7_y5108"]
+[ext_resource type="Texture2D" uid="uid://dufaq6q34lgpq" path="res://Data/Card_effect/guard/7.png" id="8_2nl8b"]
+[ext_resource type="Texture2D" uid="uid://db34cdal21hc4" path="res://Data/Card_effect/guard/8.png" id="9_aqrg8"]
+[ext_resource type="AudioStream" uid="uid://di6tinrcqg281" path="res://Data/Card_effect/blow/Spell Impact 1.wav" id="10_fceo6"]
+[ext_resource type="Texture2D" uid="uid://wrxu15lm7upx" path="res://Data/Card_effect/guard/9.png" id="10_ik0nv"]
+[ext_resource type="Texture2D" uid="uid://bmn0ecjh7kv3m" path="res://Data/Card_effect/guard/10.png" id="11_0kk6r"]
+[ext_resource type="Texture2D" uid="uid://dhhus6fo6qt2t" path="res://Data/Card_effect/guard/11.png" id="12_8qjdf"]
+[ext_resource type="Texture2D" uid="uid://dt5py4kv8ga1s" path="res://Data/Card_effect/guard/12.png" id="13_wbnoy"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_8te6m"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_4m6yx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_a8xie")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_lowbc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_f7pdg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_aalgg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_y5108")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_aalgg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_2nl8b")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_aqrg8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_2nl8b")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_aalgg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_y5108")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_aalgg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_2nl8b")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_aqrg8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_2nl8b")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_ik0nv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_0kk6r")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_8qjdf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_wbnoy")
+}],
+"loop": false,
+"name": &"default",
+"speed": 20.0
+}]
+
+[node name="effect" type="Node2D"]
+script = ExtResource("1_a5kqs")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+position = Vector2(81, 66)
+scale = Vector2(0.7, 0.7)
+sprite_frames = SubResource("SpriteFrames_8te6m")
+autoplay = "default"
+frame = 19
+frame_progress = 1.0
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("10_fceo6")

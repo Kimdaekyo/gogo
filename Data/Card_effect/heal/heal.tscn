@@ -1,0 +1,66 @@
+[gd_scene load_steps=14 format=3 uid="uid://d3rwnnfiv61ou"]
+
+[ext_resource type="Script" uid="uid://soqml7k47fsd" path="res://Data/Card_effect/CardEffectDelete.gd" id="1_y7yu6"]
+[ext_resource type="Texture2D" uid="uid://b02afa1syd0n8" path="res://Data/Card_effect/heal/1.png" id="2_pb513"]
+[ext_resource type="Texture2D" uid="uid://nxvdyjmg2yw7" path="res://Data/Card_effect/heal/2.png" id="3_cv0ys"]
+[ext_resource type="Texture2D" uid="uid://djm7uufg26wmw" path="res://Data/Card_effect/heal/3.png" id="4_suhv7"]
+[ext_resource type="Texture2D" uid="uid://bxo4f1kvb1ef2" path="res://Data/Card_effect/heal/4.png" id="5_hn24r"]
+[ext_resource type="Texture2D" uid="uid://cjso88vm6o80a" path="res://Data/Card_effect/heal/5.png" id="6_4pi22"]
+[ext_resource type="Texture2D" uid="uid://r5gqc3bxplk" path="res://Data/Card_effect/heal/6.png" id="7_ke4i0"]
+[ext_resource type="Texture2D" uid="uid://bwe8ye73kcxd" path="res://Data/Card_effect/heal/7.png" id="8_v7e2u"]
+[ext_resource type="Texture2D" uid="uid://clqjush38f0fc" path="res://Data/Card_effect/heal/8.png" id="9_dqogm"]
+[ext_resource type="Texture2D" uid="uid://c3el0ttvqkxi" path="res://Data/Card_effect/heal/9.png" id="10_i7i1c"]
+[ext_resource type="Texture2D" uid="uid://c7mtkv585wbpd" path="res://Data/Card_effect/heal/10.png" id="11_hh5vk"]
+[ext_resource type="AudioStream" uid="uid://4p4540sjjti1" path="res://Data/Card_effect/heal/Ice Wall 1.wav" id="12_udr6t"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_8te6m"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_pb513")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_cv0ys")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_suhv7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_hn24r")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_4pi22")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_ke4i0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_v7e2u")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_dqogm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_i7i1c")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_hh5vk")
+}],
+"loop": false,
+"name": &"default",
+"speed": 10.0
+}]
+
+[node name="heal" type="Node2D"]
+script = ExtResource("1_y7yu6")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+position = Vector2(81, 66)
+scale = Vector2(0.7, 0.7)
+sprite_frames = SubResource("SpriteFrames_8te6m")
+autoplay = "default"
+frame = 9
+frame_progress = 1.0
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("12_udr6t")

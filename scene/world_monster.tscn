@@ -1,0 +1,21 @@
+[gd_scene load_steps=3 format=3 uid="uid://2dqq8jvjrlhl"]
+
+[ext_resource type="Script" uid="uid://bahno7hrjsemt" path="res://Map/map_script/worldmonster.gd" id="1_oyhei"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_uvg8p"]
+radius = 150.0
+
+[node name="WorldMonster" type="Area2D" groups=["world_monster_random"]]
+scale = Vector2(0.1, 0.1)
+script = ExtResource("1_oyhei")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+z_index = 1
+scale = Vector2(0.1, 0.1)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_uvg8p")
+
+[node name="Anchor" type="Node2D" parent="."]
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

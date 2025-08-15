@@ -1,0 +1,36 @@
+[gd_resource type="Resource" script_class="MonsterData" load_steps=2 format=3 uid="uid://da70xb7pshvfw"]
+
+[ext_resource type="Script" uid="uid://dmae6iefm66rl" path="res://Data/MonsterData.gd" id="1_u6ose"]
+
+[resource]
+script = ExtResource("1_u6ose")
+id = "dal2"
+name = "달2"
+type = "야수"
+description = ""
+level = 1
+strength = 0
+agility = 0
+luck = 0
+wisdom = 0
+iconsize = 20
+max_hp = 100
+hp = 100
+max_sp = 50
+sp = 50
+defense = 0
+sp_consumption = 2
+evasion_rate = 0.0
+crit_rate = 0.1
+element = "무속성"
+weakness = Array[String]([])
+cards = Array[String](["slash"])
+drop_items = Array[String]([])
+drop_rates = Array[float]([])
+gold = 10
+Experience_plus = 1
+icon_path = "res://Data/Monster_image/dal2.png"
+die_icon_path = "res://Data/Monster_image/dal2_die.png"
+world_icon_path = "res://Data/Monster_image/dal2.png"
+spawn_regions = Array[String]([])
+metadata/_custom_type_script = "uid://dmae6iefm66rl"

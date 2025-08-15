@@ -1,0 +1,7 @@
+[gd_resource type="Resource" script_class="AttackEffect" load_steps=2 format=3 uid="uid://h0nwxtg4a53u"]
+
+[ext_resource type="Script" uid="uid://cegk2e48qmpf4" path="res://Data/Effect/AttackEffect.gd" id="1_5qqjd"]
+
+[resource]
+script = ExtResource("1_5qqjd")
+metadata/_custom_type_script = "uid://cegk2e48qmpf4"

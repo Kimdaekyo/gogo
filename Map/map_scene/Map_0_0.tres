@@ -1,0 +1,41 @@
+[gd_resource type="Resource" script_class="WorldMapData" load_steps=3 format=3 uid="uid://uoq0j8a5w8iq"]
+
+[ext_resource type="Script" uid="uid://bdjtdje4x8d0q" path="res://Data/WorldMapData.gd" id="1_t05pq"]
+[ext_resource type="PackedScene" uid="uid://dii81l8xf58bm" path="res://Map/map_scene/map_0_0.tscn" id="2_kit2w"]
+
+[resource]
+script = ExtResource("1_t05pq")
+map_name = "Map_0_0"
+tilemap_scene = ExtResource("2_kit2w")
+selected_monster_ids = Array[String](["ruin_rat", "slime_basic", "dal1"])
+random_monster_pool = Array[Dictionary]([{
+"id": "ruin_rat",
+"weight": "50"
+}, {
+"id": "slime_basic",
+"weight": "30"
+}, {
+"id": "dal1",
+"weight": "10"
+}, {
+"id": "dal2",
+"weight": "5"
+}, {
+"id": "dal3",
+"weight": "5"
+}])
+battle_backgrounds = Array[String](["res://Map/map_scene/Map_0_0/grassbackground.png"])
+selected_object_ids = Array[String](["wooden_box", "leaf_box"])
+random_object_pool = Array[Dictionary]([{
+"id": "wooden_box",
+"weight": "50"
+}, {
+"id": "leaf_box",
+"weight": "50"
+}])
+selected_event_ids = Array[String](["witch_quiz_01"])
+random_event_pool = Array[Dictionary]([{
+"id": "witch_quiz_01",
+"weight": "100"
+}])
+metadata/_custom_type_script = "uid://bdjtdje4x8d0q"

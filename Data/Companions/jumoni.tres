@@ -1,0 +1,32 @@
+[gd_resource type="Resource" script_class="CompanionData" load_steps=2 format=3 uid="uid://cjn6i45ko543e"]
+
+[ext_resource type="Script" uid="uid://bdfwooas68ity" path="res://Data/CompanionData.gd" id="1_v0y51"]
+
+[resource]
+script = ExtResource("1_v0y51")
+id = "jumoni"
+name = "주모니 빈"
+rank = "D"
+job = "warrior"
+description = "사기당해 도망다니던 과거 장사꾼. 의외로 실속 있음."
+level = 1
+strength = 5
+agility = 5
+luck = 5
+wisdom = 5
+max_hp = 50
+hp = 50
+max_sp = 50
+sp = 50
+defense = 0
+sp_consumption = 1
+evasion_rate = 0.15
+speed = 0.0
+crit_rate = 0.1
+card_added = Array[String]([])
+trait_added = Array[String]([])
+Experience_value = 0
+element = "무속성"
+weakness = Array[String]([])
+icon_path = "res://Data/Companions_image/jumoni_c.png"
+metadata/_custom_type_script = "uid://bdfwooas68ity"

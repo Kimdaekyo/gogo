@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://b2f3umrohi7yq"
+path="res://.godot/imported/Sword Impact Hit 2.wav-5577f8d03eae644a8a11a6b4fa233bb9.sample"
+
+[deps]
+
+source_file="res://Data/Card_effect/scratch/Sword Impact Hit 2.wav"
+dest_files=["res://.godot/imported/Sword Impact Hit 2.wav-5577f8d03eae644a8a11a6b4fa233bb9.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

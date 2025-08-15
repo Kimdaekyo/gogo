@@ -1,0 +1,54 @@
+[gd_scene load_steps=11 format=3 uid="uid://bnuv843wmdj2m"]
+
+[ext_resource type="Script" uid="uid://soqml7k47fsd" path="res://Data/Card_effect/CardEffectDelete.gd" id="1_6vteb"]
+[ext_resource type="Texture2D" uid="uid://dqg8mwpsdlbvt" path="res://Data/Card_effect/blow/1.png" id="2_6vteb"]
+[ext_resource type="Texture2D" uid="uid://bhunpcdfc1ota" path="res://Data/Card_effect/blow/2.png" id="3_cyr1p"]
+[ext_resource type="Texture2D" uid="uid://bxcgwtd31fs66" path="res://Data/Card_effect/blow/3.png" id="4_csosk"]
+[ext_resource type="Texture2D" uid="uid://btp5yqu03nflv" path="res://Data/Card_effect/blow/4.png" id="5_wsf2e"]
+[ext_resource type="Texture2D" uid="uid://d2001oj4yal2q" path="res://Data/Card_effect/blow/8.png" id="6_7q21p"]
+[ext_resource type="Texture2D" uid="uid://bqt3dinpnc4vt" path="res://Data/Card_effect/blow/9.png" id="7_8te6m"]
+[ext_resource type="Texture2D" uid="uid://cqbfo74wl84cm" path="res://Data/Card_effect/blow/10.png" id="8_cyr1p"]
+[ext_resource type="AudioStream" uid="uid://di6tinrcqg281" path="res://Data/Card_effect/blow/Spell Impact 1.wav" id="9_csosk"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_8te6m"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_6vteb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_cyr1p")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_csosk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_wsf2e")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_7q21p")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_8te6m")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_cyr1p")
+}],
+"loop": false,
+"name": &"default",
+"speed": 15.0
+}]
+
+[node name="Blow" type="Node2D"]
+script = ExtResource("1_6vteb")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+position = Vector2(81, 66)
+scale = Vector2(0.7, 0.7)
+sprite_frames = SubResource("SpriteFrames_8te6m")
+autoplay = "default"
+frame = 6
+frame_progress = 1.0
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("9_csosk")

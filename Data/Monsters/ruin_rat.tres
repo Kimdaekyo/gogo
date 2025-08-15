@@ -1,0 +1,36 @@
+[gd_resource type="Resource" script_class="MonsterData" load_steps=2 format=3 uid="uid://chhnc1e87i8ao"]
+
+[ext_resource type="Script" uid="uid://dmae6iefm66rl" path="res://Data/MonsterData.gd" id="1_tyonv"]
+
+[resource]
+script = ExtResource("1_tyonv")
+id = "ruin_rat"
+name = "폐렛"
+type = "야수"
+description = "폐허를 돌아다니는 쥐형 몬스터. 작지만 날렵하다."
+level = 1
+strength = 0
+agility = 0
+luck = 0
+wisdom = 0
+iconsize = 1
+max_hp = 30
+hp = 30
+max_sp = 50
+sp = 10
+defense = 0
+sp_consumption = 2
+evasion_rate = 0.2
+crit_rate = 0.1
+element = "무속성"
+weakness = Array[String](["전기", "불"])
+cards = Array[String](["scratch"])
+drop_items = Array[String](["Magic_stone"])
+drop_rates = Array[float]([1.0])
+gold = 1
+Experience_plus = 10
+icon_path = "res://Data/Monster_image/ruin_rat.png"
+die_icon_path = "res://Data/Monster_image/ruin_rat_die.png"
+world_icon_path = "res://Data/Monster_image/ruin_rat.png"
+spawn_regions = Array[String](["\"0_0\""])
+metadata/_custom_type_script = "uid://dmae6iefm66rl"

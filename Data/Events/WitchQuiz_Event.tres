@@ -1,0 +1,31 @@
+[gd_resource type="Resource" script_class="EventData" load_steps=7 format=3 uid="uid://b4qrykqbecerf"]
+
+[ext_resource type="AudioStream" uid="uid://b2f3umrohi7yq" path="res://Data/Card_effect/scratch/Sword Impact Hit 2.wav" id="1_fenrp"]
+[ext_resource type="AudioStream" uid="uid://d0aa5apjpc25i" path="res://Data/Card_effect/zap/Spell Impact 1.wav" id="2_hoyis"]
+[ext_resource type="Texture2D" uid="uid://c2dmyf65eb1v2" path="res://Data/Events/stump/2.png" id="3_fenrp"]
+[ext_resource type="Script" uid="uid://bbmr8e41pysej" path="res://Data/EventData.gd" id="4_1ed3e"]
+[ext_resource type="PackedScene" uid="uid://3fe1btjs7dox" path="res://Data/Events/stump/Event_stump.tscn" id="4_f12gd"]
+[ext_resource type="AudioStream" uid="uid://4p4540sjjti1" path="res://Data/Card_effect/heal/Ice Wall 1.wav" id="6_nut8l"]
+
+[resource]
+script = ExtResource("4_1ed3e")
+id = "witch_quiz_01"
+description = "마녀가 당신에게 수수께끼 세 가지를 낸다. 잘 맞히면 보상을 준다!"
+event_type = "퀴즈"
+banner_image = ExtResource("3_fenrp")
+background_music = ExtResource("2_hoyis")
+ambient_sound = ExtResource("1_fenrp")
+voice_clip = ExtResource("6_nut8l")
+visual_scene = ExtResource("4_f12gd")
+choices = Array[String](["준비됐습니다.", "그만두겠습니다."])
+result_ids = Array[String]([])
+quiz_questions = Array[String](["달은 언제 나타나나요?", "물이 얼면 무엇이 되나요?", "거울을 들여다보면 누구를 보나요?"])
+quiz_answers = Array[String](["밤", "얼음", "자신"])
+monster_ids = Array[String]([])
+destination_map = ""
+spawn_position = Vector2(0, 0)
+item_ids = Array[String](["Magic_stone"])
+hp_change = 10
+sp_change = 20
+once_only = true
+metadata/_custom_type_script = "uid://bbmr8e41pysej"

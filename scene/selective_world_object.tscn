@@ -1,0 +1,16 @@
+[gd_scene load_steps=3 format=3 uid="uid://s81y3yemocoj"]
+
+[ext_resource type="Script" uid="uid://dnghy2d12f2go" path="res://Map/map_script/WorldObject.gd" id="1_gln58"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_2nfuv"]
+size = Vector2(127.5, 109.333)
+
+[node name="SelectiveWorldObject" type="Area2D" groups=["selective_world_object"]]
+scale = Vector2(0.3, 0.3)
+script = ExtResource("1_gln58")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0, -3.33333)
+shape = SubResource("RectangleShape2D_2nfuv")
+
+[node name="Anchor" type="Node2D" parent="."]

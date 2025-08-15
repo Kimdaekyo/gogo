@@ -1,0 +1,36 @@
+[gd_resource type="Resource" script_class="MonsterData" load_steps=2 format=3 uid="uid://cq3xnfn84xjbm"]
+
+[ext_resource type="Script" uid="uid://dmae6iefm66rl" path="res://Data/MonsterData.gd" id="1_eqn0e"]
+
+[resource]
+script = ExtResource("1_eqn0e")
+id = "slime_basic"
+name = "작은슬라임"
+type = "슬라임"
+description = "완전 작은 슬라임"
+level = 1
+strength = 0
+agility = 0
+luck = 0
+wisdom = 0
+iconsize = 1
+max_hp = 20
+hp = 20
+max_sp = 50
+sp = 10
+defense = 0
+sp_consumption = 10
+evasion_rate = 0.0
+crit_rate = 0.1
+element = "무속성"
+weakness = Array[String]([])
+cards = Array[String](["slash"])
+drop_items = Array[String]([])
+drop_rates = Array[float]([])
+gold = 10
+Experience_plus = 1
+icon_path = "res://Data/Monster_image/slime_basic.png"
+die_icon_path = "res://Data/Monster_image/slime_basic_die.png"
+world_icon_path = "res://Data/Monster_image/slime_basic.png"
+spawn_regions = Array[String]([])
+metadata/_custom_type_script = "uid://dmae6iefm66rl"

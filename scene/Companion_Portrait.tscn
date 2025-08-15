@@ -1,0 +1,58 @@
+[gd_scene load_steps=2 format=3 uid="uid://baqngquw3whsu"]
+
+[ext_resource type="Script" uid="uid://7of7bwjx4ll0" path="res://Script/companion_portrait.gd" id="1_nhtv5"]
+
+[node name="CompanionPortrait" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_nhtv5")
+
+[node name="LayoutRoot" type="HBoxContainer" parent="."]
+layout_mode = 0
+offset_left = 30.0
+offset_right = 500.0
+offset_bottom = 111.0
+
+[node name="PortraitIcon_Name" type="VBoxContainer" parent="LayoutRoot"]
+layout_mode = 2
+
+[node name="PortraitIcon" type="TextureRect" parent="LayoutRoot/PortraitIcon_Name"]
+custom_minimum_size = Vector2(100, 111)
+layout_mode = 2
+expand_mode = 3
+stretch_mode = 5
+
+[node name="HPSP" type="VBoxContainer" parent="LayoutRoot"]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+alignment = 1
+
+[node name="NameLabel" type="Label" parent="LayoutRoot/HPSP"]
+layout_mode = 2
+horizontal_alignment = 1
+
+[node name="HPBar" type="ProgressBar" parent="LayoutRoot/HPSP"]
+visible = false
+custom_minimum_size = Vector2(100, 40)
+layout_mode = 2
+
+[node name="HPLabel" type="Label" parent="LayoutRoot/HPSP"]
+layout_mode = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="SPBar" type="ProgressBar" parent="LayoutRoot/HPSP"]
+visible = false
+custom_minimum_size = Vector2(100, 40)
+layout_mode = 2
+
+[node name="SPLabel" type="Label" parent="LayoutRoot/HPSP"]
+layout_mode = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="EffectAnchor" type="Node2D" parent="."]

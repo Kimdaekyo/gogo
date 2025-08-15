@@ -1,0 +1,16 @@
+[gd_scene load_steps=3 format=3 uid="uid://cea8ymh2y410q"]
+
+[ext_resource type="Script" uid="uid://bg3sgngapxu48" path="res://Map/map_script/WorldEvent.gd" id="1_ke14o"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_fgayk"]
+
+[node name="selectiveWorldEvent" type="Area2D" groups=["selective_world_event"]]
+scale = Vector2(0.3, 0.3)
+script = ExtResource("1_ke14o")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CapsuleShape2D_fgayk")
+
+[node name="Anchor" type="Node2D" parent="."]

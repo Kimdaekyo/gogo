@@ -1,0 +1,34 @@
+[gd_resource type="Resource" script_class="CardData" load_steps=2 format=3 uid="uid://bop66d6r12biy"]
+
+[ext_resource type="Script" uid="uid://dkw0acjd1hesu" path="res://Data/CardData.gd" id="1_34c7m"]
+
+[resource]
+script = ExtResource("1_34c7m")
+id = "guard"
+name = "막기"
+description = "자신이나 동료의 공격을 막는다"
+card_type = "방어"
+sp_cost = 0
+hp_cost = 0
+turn_cost = 0
+hit_chance = 1.0
+attack_min = 0
+attack_max = 0
+hit_count = 1
+heal = 0
+sp_heal = 0
+once_per_turn = false
+defense_turns = 1
+defense_amount = 5
+evasion_turns = 0
+evasion_amount = 0.0
+buff_effect = Array[String]([])
+debuff_effect = Array[String]([])
+status_effect = ""
+status_chance = 0.0
+critical_chance = 0.1
+special_effect = ""
+target_scope = "단일"
+icon_path = "res://Data/Card_image/guard.png"
+effect_scene_path = "res://Data/Card_effect/guard/guard.tscn"
+metadata/_custom_type_script = "uid://dkw0acjd1hesu"

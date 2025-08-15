@@ -1,0 +1,41 @@
+[gd_resource type="Resource" script_class="InventoryItem" load_steps=3 format=3 uid="uid://civevxcxp26kf"]
+
+[ext_resource type="Script" uid="uid://bamt5q6hcra14" path="res://addons/SwiftInv/Scripts/InventoryItem.gd" id="1_0pb88"]
+[ext_resource type="Texture2D" uid="uid://chaw6w0a0ow2x" path="res://Data/Items_img/magic_stone75.png" id="2_khf2y"]
+
+[resource]
+script = ExtResource("1_0pb88")
+id = "Magic_stone"
+name = "Magic_stone"
+type = "기타"
+rarity = "C"
+description = "마력석이다."
+texture = ExtResource("2_khf2y")
+strength = 0
+agility = 0
+luck = 0
+wisdom = 0
+heal = 0
+sp_heal = 0
+defense = 0
+evasion_rate = 0.0
+crit_rate = 0.0
+escape_rate = 0.0
+status_resist = 0.0
+fire_resist = 0.0
+ice_resist = 0.0
+poison_resist = 0.0
+lightning_resist = 0.0
+sp_cost_reduction = 0
+special_effect = ""
+weight = 0.0
+max_weight_increase = 0
+inventory_slot_increase = 0
+amount = 1
+max_stack = 24
+stackable = false
+card_added = Array[String]([])
+trait_added = Array[String]([])
+icon_path = ""
+material_classification = "기타"
+metadata/_custom_type_script = "uid://bamt5q6hcra14"

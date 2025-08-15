@@ -1,0 +1,7 @@
+[gd_resource type="Resource" script_class="HealEffect" load_steps=2 format=3 uid="uid://dsvfk1l0a5jf"]
+
+[ext_resource type="Script" uid="uid://bf42gvsn05bim" path="res://Data/Effect/HealEffect.gd" id="1_56wu2"]
+
+[resource]
+script = ExtResource("1_56wu2")
+metadata/_custom_type_script = "uid://bf42gvsn05bim"

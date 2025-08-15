@@ -1,0 +1,52 @@
+[gd_scene load_steps=11 format=3 uid="uid://c5i82ooohpcuk"]
+
+[ext_resource type="Script" uid="uid://soqml7k47fsd" path="res://Data/Card_effect/CardEffectDelete.gd" id="1_gmgrm"]
+[ext_resource type="Texture2D" uid="uid://cmnhg43iwsgsj" path="res://Data/Card_effect/slash/1.png" id="2_qfh6r"]
+[ext_resource type="Texture2D" uid="uid://fdnqhj6yvd12" path="res://Data/Card_effect/slash/2.png" id="3_2wp0j"]
+[ext_resource type="Texture2D" uid="uid://b27nctdja1owa" path="res://Data/Card_effect/slash/3.png" id="4_4s13s"]
+[ext_resource type="Texture2D" uid="uid://b8ancgd6tvjt3" path="res://Data/Card_effect/slash/4.png" id="5_uw4hv"]
+[ext_resource type="Texture2D" uid="uid://c8jstvhd8bwxg" path="res://Data/Card_effect/slash/5.png" id="6_lh5c7"]
+[ext_resource type="Texture2D" uid="uid://hgqhx2u77uwt" path="res://Data/Card_effect/slash/6.png" id="7_e5e0j"]
+[ext_resource type="Texture2D" uid="uid://bwbx8wigmdgb6" path="res://Data/Card_effect/slash/8.png" id="8_2wp0j"]
+[ext_resource type="AudioStream" uid="uid://cco4f6gr8i4cg" path="res://Data/Card_effect/slash/Sword Attack 1.wav" id="9_xksgd"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_8te6m"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_qfh6r")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_2wp0j")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_4s13s")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_uw4hv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_lh5c7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_e5e0j")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_2wp0j")
+}],
+"loop": false,
+"name": &"default",
+"speed": 20.0
+}]
+
+[node name="effect" type="Node2D"]
+script = ExtResource("1_gmgrm")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+position = Vector2(81, 66)
+scale = Vector2(0.7, 0.7)
+sprite_frames = SubResource("SpriteFrames_8te6m")
+autoplay = "default"
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("9_xksgd")

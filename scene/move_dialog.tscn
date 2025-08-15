@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://b0nb8hfp0viku"]
+
+[node name="CanvasLayer" type="CanvasLayer"]
+
+[node name="MoveDialog" type="ConfirmationDialog" parent="."]
+position = Vector2i(0, 36)
+visible = true

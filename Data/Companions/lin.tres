@@ -1,0 +1,30 @@
+[gd_resource type="Resource" script_class="CompanionData" load_steps=2 format=3 uid="uid://de63n03lufxrd"]
+
+[ext_resource type="Script" uid="uid://bdfwooas68ity" path="res://Data/CompanionData.gd" id="1_lsyai"]
+
+[resource]
+script = ExtResource("1_lsyai")
+id = "lin"
+name = "린"
+rank = "C"
+description = "탐험가 소녀"
+level = 1
+strength = 50
+agility = 0
+luck = 0
+wisdom = 0
+max_hp = 100
+hp = 100
+max_sp = 50
+sp = 50
+defense = 0
+sp_consumption = 10
+evasion_rate = 0.0
+speed = 0.0
+crit_rate = 0.1
+card_added = Array[String]([])
+trait_added = Array[String]([])
+element = "무속성"
+weakness = Array[String]([])
+icon_path = "res://Data/Companions_image/lin_c.png"
+metadata/_custom_type_script = "uid://bdfwooas68ity"

@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="WorldObjectData" load_steps=3 format=3 uid="uid://c6qlufcqoa6qq"]
+
+[ext_resource type="Script" uid="uid://cadk16wdokgvu" path="res://Data/WorldObjectData.gd" id="1_qrtid"]
+[ext_resource type="PackedScene" uid="uid://44ox60gcssv" path="res://Data/WorldObjects/wooden_box/wooden_box.tscn" id="2_mekl2"]
+
+[resource]
+script = ExtResource("1_qrtid")
+id = "wooden_box"
+description = "상자를 발견했습니다."
+confirm_text = "상자를 여시겠습니까?"
+object_type = "아이템+전투"
+item_ids = Array[String](["magic_stone"])
+random_drop = false
+hp_change = 0
+sp_change = 0
+monster_ids = Array[String](["dal1"])
+chance_for_fight = 0.5
+once_only = false
+visual_scene = ExtResource("2_mekl2")
+metadata/_custom_type_script = "uid://cadk16wdokgvu"
